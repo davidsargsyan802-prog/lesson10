@@ -1,0 +1,24 @@
+{
+  "people": [
+    { "id": 1,  "name": "liam walker",     "age": 17, "gender": "male",   "email": "liam.walker1@example.com" },
+    { "id": 2,  "name": "olivia harris",  "age": 22, "gender": "female", "email": "olivia.harris2@example.com" },
+    { "id": 3,  "name": "noah clark",     "age": 34, "gender": "male",   "email": "noah.clark3@example.com" },
+    { "id": 4,  "name": "emma lewis",     "age": 15, "gender": "female", "email": "emma.lewis4@example.com" },
+    { "id": 5,  "name": "james young",    "age": 28, "gender": "male",   "email": "james.young5@example.com" },
+    { "id": 6,  "name": "ava king",       "age": 19, "gender": "female", "email": "ava.king6@example.com" },
+    { "id": 7,  "name": "lucas wright",   "age": 13, "gender": "male",   "email": "lucas.wright7@example.com" },
+    { "id": 8,  "name": "mia scott",      "age": 41, "gender": "female", "email": "mia.scott8@example.com" },
+    { "id": 9,  "name": "ethan green",    "age": 30, "gender": "male",   "email": "ethan.green9@example.com" },
+    { "id": 10, "name": "sophia baker",   "age": 16, "gender": "female", "email": "sophia.baker10@example.com" },
+    { "id": 11, "name": "michael adams",  "age": 55, "gender": "male",   "email": "michael.adams11@example.com" },
+    { "id": 12, "name": "isabella nelson","age": 24, "gender": "female", "email": "isabella.nelson12@example.com" },
+    { "id": 13, "name": "daniel hill",    "age": 18, "gender": "male",   "email": "daniel.hill13@example.com" },
+    { "id": 14, "name": "charlotte ramsey","age": 27,"gender": "female", "email": "charlotte.ramsey14@example.com" },
+    { "id": 15, "name": "henry foster",   "age": 14, "gender": "male",   "email": "henry.foster15@example.com" },
+    { "id": 16, "name": "amelia powell",  "age": 33, "gender": "female", "email": "amelia.powell16@example.com" },
+    { "id": 17, "name": "jack reed",      "age": 21, "gender": "male",   "email": "jack.reed17@example.com" },
+    { "id": 18, "name": "grace morgan",   "age": 12, "gender": "female", "email": "grace.morgan18@example.com" },
+    { "id": 19, "name": "benjamin carter","age": 45, "gender": "male",   "email": "benjamin.carter19@example.com" },
+    { "id": 20, "name": "ella turner",    "age": 29, "gender": "female", "email": "ella.turner20@example.com" }
+  ]
+}
